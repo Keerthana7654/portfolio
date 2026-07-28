@@ -1,15 +1,5 @@
-/**
- * KEERTHANA R. — 2026 PORTFOLIO
- * Cosmic/solar theme · Red-dark palette · Modern SaaS design
- *
- * PRESERVED: #370001 bg · rgb(162,0,0) glow · red accent · solar identity
- * REBUILT:   Everything else — layout, type, animations, components, UX
- *
- * Drop-in single file. Pair with your existing Pics/ imports.
- */
-
 import React, { useState, useEffect, useRef, useCallback } from "react";
-import myPic from "./assets/myPic.jpg";
+import myPic from "./assets/myPic.png";
 import instagram from "./assets/instagram.svg"
 import linkedin from "./assets/linkedin.svg"
 import mail from "./assets/mail.svg"
