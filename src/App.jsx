@@ -1063,7 +1063,7 @@ const PROJECTS = [
     ],
     outcome:"24 JUnit tests on every push · 0 repeat pipeline failures · 0 unauthorized-access defects",
     tech:["Java", "Spring Boot", "Spring Security", "JWT", "MySQL", "Flyway", "Hibernate/JPA", "React.js", "Docker", "GitHub Actions"],
-    live:"https://taskflow08.netlify.app/",
+    live:"https://task-flow08.netlify.app/",
     featured:true,
   },
   {
