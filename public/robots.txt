@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://keerthana08-portfolio.netlify.app/sitemap.xml
+Sitemap: https://keerthana-portfolio.cv/sitemap.xml
