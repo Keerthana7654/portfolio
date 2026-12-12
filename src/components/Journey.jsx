@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { reduceMotion } from "../motion.js";
-import { achievements, certs, timeline, job } from "../data.js";
+import { achievements, certs, certWall, timeline, job, asset } from "../data.js";
 
 /** Rolling odometer: each digit column slides to its value. */
 function Odometer({ value }) {
@@ -52,6 +52,19 @@ export default function Journey() {
                 </li>
               ))}
             </ol>
+          </div>
+        </div>
+
+        <div className="wall">
+          <div className="mono"><span>The paper · tap to open</span><span>{certWall.length}</span></div>
+          <div className="wall-row">
+            {certWall.map((c) => (
+              <a key={c.img} className={"pcard" + (c.tall ? " tall" : "") + (c.dark ? " dark" : "")} href={c.href || asset("certs/" + c.img)} target="_blank" rel="noopener noreferrer">
+                <span className="pimg"><img src={asset("certs/" + c.img)} alt={c.t} loading="lazy" /></span>
+                <small>{c.k}</small>
+                <b>{c.t}</b>
+              </a>
+            ))}
           </div>
         </div>
 

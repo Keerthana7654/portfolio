@@ -1,7 +1,7 @@
 // All portfolio content lives here, so text can be edited without touching components.
 const base = import.meta.env.BASE_URL;
 export const asset = (p) => `${base}assets/${p}`;
-
+ 
 export const profile = {
   name: "Keerthana R.",
   first: "Keerthana",
@@ -16,14 +16,14 @@ export const profile = {
     { label: "Instagram", href: "https://www.instagram.com/ll__keerthana__ll" },
   ],
 };
-
+ 
 export const heroStats = [
   { v: 8.92, d: 2, suf: "", label: "BCA CGPA, Bangalore University", cls: "s1" },
   { v: 3, d: 0, suf: "", label: "Full-stack apps designed, built and deployed", cls: "s2" },
   { v: 4, d: 0, suf: " mo", label: "Java Full Stack internship at Nex Fusion Technologies", cls: "s3" },
   { v: 31, d: 0, suf: "/31", label: "Bank-domain tests passing in PhishGuard", cls: "s4" },
 ];
-
+ 
 export const projects = [
   {
     id: "phishguard", kind: "Personal project", name: "PhishGuard", area: "Security · Full stack", date: "Nov 2026",
@@ -69,18 +69,18 @@ export const projects = [
     src: "https://github.com/Keerthana7654/AI-Emotion-Adaptive-UI-Dynamic-Frontend-that-changes-based-on-user-mood-",
   },
   {
-    id: "nexfusion", kind: "Company Project(Nex Fusion Technologies)", name: "Ticket Management Platform", img: null,
+    id: "nexfusion", kind: "Java Full Stack Developer Intern", name: "Nex Fusion Technologies", img: null,
     desc: "4-month internship in a 3-member Agile team: 10 Spring Boot REST endpoints, Spring Security RBAC for 3 roles, 12+ JUnit/Mockito tests and 4 React.js screens.",
     demo: "#journey",
   },
 ];
-
+ 
 export const skills = [
   ["Java", "n", 44], ["SQL", "n", 34], ["JavaScript", "n", 40], ["MySQL", "n", 40], ["HTML5", "n", 32], ["CSS3", "n", 32], ["Android (Java)", "n", 40], ["JSON", "n", 30],
   ["Spring Boot", "b", 48], ["Spring Security", "b", 44], ["React.js", "b", 44], ["Hibernate / JPA", "b", 42], ["JWT", "b", 34], ["Docker", "b", 38], ["Git", "b", 32], ["GitHub Actions", "b", 42], ["JUnit", "b", 34], ["Mockito", "b", 36], ["Maven", "b", 32], ["Flyway", "b", 34], ["GCP", "b", 30], ["face-api.js", "b", 38],
   ["REST APIs", "g", 40], ["RBAC", "g", 30], ["DSA", "g", 30], ["OOP", "g", 28], ["Agile / Scrum", "g", 40], ["CI/CD", "g", 32], ["API Security", "g", 40], ["Query Optimization", "g", 46], ["Linux", "g", 30], ["WebSocket", "g", 36],
 ];
-
+ 
 export const achievements = [
   { v: "31", sup: "/31", c: "bank-domain tests passing", s: "PhishGuard · 19 banks" },
   { v: "49", sup: "", c: "test URLs with identical verdicts on 3 clients", s: "PhishGuard · Spring Boot" },
@@ -89,14 +89,36 @@ export const achievements = [
   { v: "40", sup: "%", c: "fewer false-positive emotion reads", s: "MoodPlay · face-api.js" },
   { v: "300", sup: "ms", c: "or less detection latency, end to end", s: "MoodPlay · WebSocket" },
 ];
-
+ 
+const skillsProfile = "https://www.skills.google/public_profiles/a75e9a2a-ca91-4a1a-9ee4-995094e77ac0";
+ 
 export const certs = [
+  { t: "Google Cloud Skill Badges ×4", s: "GDG Google Cloud Learn With Communities 2026 · UVCE", href: skillsProfile },
+  { t: "Oracle Java Foundations & Learning Explorer", s: "Oracle badges" },
+  { t: "LeetCode 50 Days", s: "Solved problems on 50+ days · 2026" },
+  { t: "AI Quiz Off 2026", s: "Certificate of achievement · Rank 11" },
+  { t: "DSA in Java · Elite Quiz Series", s: "Scored 90% · Aug 2026" },
+  { t: "HackDavengers 1.0", s: "8-hour online hackathon · Devengers × Unstop" },
+  { t: "Executive Committee Head, Academics", s: "Cohort of 40+ students · 2023–24" },
   { t: "Full Stack Java Development", s: "JSpiders · Jan 2023 – Jan 2024" },
-  { t: "Google Skills Badges", s: "GDG Google Cloud Learn With Communities 2026, UVCE", href: "https://www.skills.google/public_profiles/a75e9a2a-ca91-4a1a-9ee4-995094e77ac0" },
   { t: "Runner-up, Crackathon", s: "Inter-college technical competition, Surana College" },
-  { t: "Exec Committee Head, Academics", s: "Coordinated a 40+ student cohort" },
 ];
-
+ 
+/** The certificate wall: images live in public/assets/certs/. */
+export const certWall = [
+  { img: "google-agent-skills.webp", t: "Use Agent Skills with Multi-Agent Systems", k: "Google Cloud · Skill badge", href: skillsProfile },
+  { img: "google-iam.webp", t: "Configure Service Accounts and IAM Roles", k: "Google Cloud · Skill badge", href: skillsProfile },
+  { img: "google-data.webp", t: "Store, Process, and Manage Data on Google Cloud", k: "Google Cloud · Skill badge", href: skillsProfile },
+  { img: "google-website.webp", t: "Build a Website on Google Cloud", k: "Google Cloud · Skill badge", href: skillsProfile },
+  { img: "oracle-java-foundations.webp", t: "Java Foundations", k: "Oracle · Badge", dark: true },
+  { img: "oracle-learning-explorer.webp", t: "Learning Explorer", k: "Oracle · Badge", dark: true },
+  { img: "leetcode-50.webp", t: "50 Days Badge 2026", k: "LeetCode", tall: true },
+  { img: "ai-quiz-off.webp", t: "AI Quiz Off 2026 · Rank 11", k: "Certificate of achievement" },
+  { img: "elite-quiz-dsa.webp", t: "DSA in Java · Scored 90%", k: "Elite Quiz Series · Aug 2026" },
+  { img: "hackdavengers.webp", t: "HackDavengers 1.0", k: "Devengers × Unstop" },
+  { img: "exec-head.webp", t: "Executive Committee Head, Academics", k: "Vasavi Jnana Peetha · 2023–24" },
+];
+ 
 export const timeline = [
   { when: "Jan 2022 – Nov 2024", t: "BCA", s: "Vasavi Jnana Peetha First Grade College · CGPA 8.92" },
   { when: "Jan 2023 – Jan 2024", t: "Full Stack Java", s: "JSpiders certification" },
@@ -104,7 +126,7 @@ export const timeline = [
   { when: "Jun – Sep 2026", t: "Internship", s: "Java Full Stack Developer Intern, Nex Fusion Technologies" },
   { when: "Now", t: "Open to roles", s: "Software Engineer · Java Full Stack Developer", now: true },
 ];
-
+ 
 export const job = {
   role: "Java Full Stack Developer Intern",
   company: "Nex Fusion Technologies",

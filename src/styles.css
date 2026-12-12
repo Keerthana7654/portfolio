@@ -260,6 +260,18 @@ header nav a:hover{opacity:1}
 .certs li b{font:400 20px/1.25 var(--serif)}
 .certs li span{display:block;font-size:13px;color:var(--mute);margin-top:4px}
 .certs li a{font:500 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--sky);text-decoration:none}
+.wall{margin-top:clamp(60px,8vw,110px)}
+.wall>.mono{color:var(--mute);display:flex;justify-content:space-between}
+.wall-row{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 4px 30px;margin:0 -4px;scrollbar-width:thin;scrollbar-color:rgba(143,182,245,.35) transparent}
+.pcard{flex:0 0 clamp(210px,24vw,290px);scroll-snap-align:start;text-decoration:none;color:inherit;transform:rotate(-1.6deg);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.pcard:nth-child(even){transform:rotate(1.4deg) translateY(8px)}
+.pcard:hover,.pcard:focus-visible{transform:rotate(0) translateY(-6px)}
+.pimg{display:block;position:relative;aspect-ratio:4/3;background:var(--cream);border-radius:10px;padding:10px;box-shadow:0 18px 40px -18px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.06)}
+.pimg img{position:absolute;inset:10px;width:calc(100% - 20px);height:calc(100% - 20px);object-fit:contain;border-radius:4px}
+.pcard.tall .pimg img{object-fit:cover;object-position:center 30%}
+.pcard.dark .pimg{background:#000}
+.pcard small{display:block;margin-top:14px;font:500 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sky)}
+.pcard b{display:block;font:400 18px/1.25 var(--serif);margin-top:4px}
 .tl{margin-top:110px}
 .tl h3{font-size:clamp(34px,4vw,54px);margin:16px 0 40px}
 .tl h3 em{color:#8fb6f5}
@@ -313,6 +325,3 @@ footer a{text-decoration:none}
 @media(max-width:520px){.two{grid-template-columns:1fr}}
 
 @media(prefers-reduced-motion:reduce){.track,.cam u{animation:none}.anim>*{animation:none}}
-
-
-.pcopy{transform:translateY(-100px)}
