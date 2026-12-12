@@ -89,7 +89,7 @@ header nav a:hover{opacity:1}
  .hcopy{bottom:6vh;right:20px}
  .hcopy h1{font-size:44px;margin-bottom:18px}
  .quote{display:none}.mquote{display:block}
- .s1{left:6%;top:10%}.s3{right:6%;top:10%}.s2{left:6%;top:79%}.s4{right:6%;top:79%}
+ .s1{left:6%;top:max(10%,76px)}.s3{right:6%;top:max(10%,76px)}.s2{left:6%;top:79%}.s4{right:6%;top:79%}
  .stat b{font-size:36px}.stat span{font-size:9px;max-width:140px;margin-top:6px}
  .s3,.s4{text-align:right}.s3 span,.s4 span{margin-left:auto}
  .lines{display:none}
@@ -98,7 +98,7 @@ header nav a:hover{opacity:1}
 /* ---------- ABOUT ---------- */
 #about{background:linear-gradient(180deg,#d7e4f7,#e9f0fa);color:var(--ink);position:relative}
 @media(min-width:900px){#about{height:240vh}#about .pin{display:flex;align-items:center}}
-@media(max-width:899px){#about .pin{position:relative;height:auto;overflow:visible}}
+@media(max-width:899px){#about{overflow-x:hidden;overflow-x:clip}#about .pin{position:relative;height:auto;overflow:visible}}
 .aw{width:100%;max-width:1240px;margin:0 auto;padding:110px clamp(20px,5vw,60px) 80px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(30px,6vw,90px);align-items:center}
 .arch{position:relative;aspect-ratio:4/5;max-height:72vh;margin:0 auto;width:100%}
 .arch .bg{position:absolute;inset:6% 4% 0;border-radius:999px 999px 0 0;background:linear-gradient(180deg,#1f5fe0,#4f8af0 60%,#9cc0f6)}
@@ -218,6 +218,11 @@ header nav a:hover{opacity:1}
 .cam u{position:absolute;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,#8fb6f5,transparent);animation:scan 2.4s ease-in-out infinite alternate;text-decoration:none}
 @keyframes scan{from{top:10%}to{top:90%}}
 @media(max-width:900px){.pw{grid-template-columns:1fr;gap:18px;padding-top:80px}.device{max-height:30vh;aspect-ratio:auto;height:30vh;order:2}.ptext p.r{font-size:13.5px}.res-l,.dash{display:none}.ptext h2{margin:8px 0 6px}.ptext ul{display:none}.ptext h2{font-size:44px}.tagl{margin-bottom:12px}.tabs{margin-top:16px;gap:16px}.plinks{margin-top:14px}.ptext{height:auto}}
+/* Short laptop screens: shrink the case-study text so the buttons and tabs stay on screen */
+@media(min-width:901px) and (max-height:820px){.pw{padding-top:76px;padding-bottom:20px}.ptext>.lbl{margin-bottom:10px}.ptext h2{font-size:clamp(40px,8.5vh,72px);margin:6px 0 6px}.tagl{font-size:clamp(16px,2.6vh,20px);margin-bottom:14px}.ptext p.r{font-size:14px;margin-top:6px}.ptext ul{margin-top:10px;gap:5px}.ptext li{font-size:12.5px}.dash{margin:14px 0 8px}.tech{font-size:10px;line-height:1.7}.plinks{margin-top:14px}.tabs{margin-top:14px}.device{max-height:60vh}}
+@media(min-width:901px) and (max-height:680px){.ptext ul,.res-l{display:none}}
+/* Short phones: smaller mock screen so it fits under the text */
+@media(max-width:900px) and (max-height:760px){.pw{padding-top:70px;gap:12px}.device{height:24vh}.ptext h2{font-size:38px}.tagl{font-size:16px}}
 
 /* ---------- SKILLS ---------- */
 #skills{position:relative;background:linear-gradient(180deg,#faf8f0 0%,#f8f2dc 70%,#f5ecc9 100%);color:var(--ink);padding:120px 0 0;overflow:hidden}

@@ -79,6 +79,7 @@ export default function Hero() {
         else if (p < 0.48) { el.classList.remove("on"); done.delete(i); }
       });
       if (!mob && p > 0.45 && p < 1) drawLines(ax, ay, aw, ah);
+      else if (svg.current.firstChild) svg.current.innerHTML = "";
     });
   }, []);
 
